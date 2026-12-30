@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Team9")(type "KiCad")(uri "${KIPRJMOD}/Team9.kicad_sym")(options "")(descr ""))
+)
